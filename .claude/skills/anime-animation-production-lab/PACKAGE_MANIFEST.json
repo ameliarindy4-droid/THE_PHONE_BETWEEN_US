@@ -1,0 +1,8 @@
+{
+  "package": "Anime Animation Production Lab",
+  "version": "2.0.0",
+  "skill_name": "anime-animation-production-lab",
+  "role": "Visual production and post-production specialist. Owns scene/shot bible, storyboard, animatic, staging, acting, motion, camera, environment, style implementation, generator prompts, editing, and visual/audio-visual QC.",
+  "contract": "APHC-2.0.0",
+  "entrypoint": "SKILL.md"
+}

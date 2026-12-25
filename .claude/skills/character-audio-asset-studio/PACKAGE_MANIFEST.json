@@ -1,0 +1,8 @@
+{
+  "package": "Character & Audio Asset Studio",
+  "version": "2.0.0",
+  "skill_name": "character-audio-asset-studio",
+  "role": "Source-asset specialist. Owns visual reference inspection, character identity, voice/speaker mapping, audio metadata, transcripts, cue segmentation, and audio-visual timing. Never invents inaccessible asset details.",
+  "contract": "APHC-2.0.0",
+  "entrypoint": "SKILL.md"
+}

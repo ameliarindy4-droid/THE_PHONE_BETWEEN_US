@@ -1,0 +1,35 @@
+﻿# Secrets and credentials
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+*token*
+*auth*
+
+# Local application settings
+.claude/settings.local.json
+
+# Cache and temporary files
+__pycache__/
+*.tmp
+*.log
+.cache/
+
+# Generated media and renders
+07_GENERATED_IMAGES/
+08_GENERATED_VIDEOS/
+10_EDITING/
+11_QC/
+12_FINAL_RENDER/
+
+# Large audio and video
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.mkv
+
+# Operating system files
+Thumbs.db
+.DS_Store

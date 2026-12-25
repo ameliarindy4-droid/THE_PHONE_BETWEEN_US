@@ -1,0 +1,8 @@
+{
+  "package": "Anime Production Director",
+  "version": "2.0.0",
+  "skill_name": "anime-production-director",
+  "role": "Project owner, story director, production planner, and inter-skill coordinator. Owns creative intent, story canon, scope, schedule, approvals, and delivery decisions. Does not perform detailed asset forensics or shot-level animation engineering.",
+  "contract": "APHC-2.0.0",
+  "entrypoint": "SKILL.md"
+}
