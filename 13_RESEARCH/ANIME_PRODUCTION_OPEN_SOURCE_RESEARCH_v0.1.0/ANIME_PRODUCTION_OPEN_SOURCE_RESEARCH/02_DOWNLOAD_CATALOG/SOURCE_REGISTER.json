@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Blender download",
+    "url": "https://www.blender.org/download/"
+  },
+  {
+    "name": "Blender 5.2 LTS",
+    "url": "https://www.blender.org/releases/5-2/"
+  },
+  {
+    "name": "OpenToonz",
+    "url": "https://opentoonz.github.io/"
+  },
+  {
+    "name": "OpenToonz releases",
+    "url": "https://github.com/opentoonz/opentoonz/releases"
+  },
+  {
+    "name": "Synfig",
+    "url": "https://www.synfig.org/download-stable/"
+  },
+  {
+    "name": "Krita",
+    "url": "https://krita.org/en/download/"
+  },
+  {
+    "name": "FFmpeg",
+    "url": "https://ffmpeg.org/download.html"
+  },
+  {
+    "name": "FFmpeg legal",
+    "url": "https://ffmpeg.org/legal.html"
+  },
+  {
+    "name": "Agent Skills specification",
+    "url": "https://agentskills.io/specification"
+  },
+  {
+    "name": "Claude Code skills",
+    "url": "https://code.claude.com/docs/en/skills"
+  },
+  {
+    "name": "Claude Code features",
+    "url": "https://code.claude.com/docs/en/features-overview"
+  },
+  {
+    "name": "Rhubarb Lip Sync",
+    "url": "https://github.com/DanielSWolf/rhubarb-lip-sync"
+  },
+  {
+    "name": "AYON",
+    "url": "https://github.com/ynput/ayon"
+  },
+  {
+    "name": "Kitsu",
+    "url": "https://github.com/cgwire/kitsu"
+  },
+  {
+    "name": "OpenCue",
+    "url": "https://github.com/AcademySoftwareFoundation/OpenCue"
+  }
+]

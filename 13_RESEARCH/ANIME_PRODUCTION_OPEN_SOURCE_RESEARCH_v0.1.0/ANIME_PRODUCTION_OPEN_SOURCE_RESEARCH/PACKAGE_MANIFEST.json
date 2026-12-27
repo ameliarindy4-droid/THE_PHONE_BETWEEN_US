@@ -1,0 +1,41 @@
+{
+  "package_name": "ANIME_PRODUCTION_OPEN_SOURCE_RESEARCH",
+  "version": "0.1.0",
+  "snapshot_date": "2026-12-25",
+  "status": "RESEARCH_DRAFT_NOT_PRODUCTION_READY",
+  "third_party_binaries_included": false,
+  "finished_skills_included": false,
+  "review": {
+    "source_catalog": "initial_pass",
+    "license_audit": "partial",
+    "hardware_compatibility": "not_verified",
+    "runtime_tests": "not_run"
+  },
+  "files": [
+    {
+      "path": "02_DOWNLOAD_CATALOG/OFFICIAL_DOWNLOAD_CATALOG.md",
+      "sha256": "5113eb38d769193fba74a455975568a40aebfd651c9740e785943e6de6656a06",
+      "size_bytes": 3176
+    },
+    {
+      "path": "02_DOWNLOAD_CATALOG/SOURCE_REGISTER.json",
+      "sha256": "e7246db8ff716a45254ad887409adc2f649030cd7d43c4e0cbb76dc708195cec",
+      "size_bytes": 1327
+    },
+    {
+      "path": "03_SKILL_ARCHITECTURE/MASTER_ARCHITECTURE.md",
+      "sha256": "c3b44034559522b7d1765918ba75df353402eddc77540ab54b4a151d03bc7045",
+      "size_bytes": 2688
+    },
+    {
+      "path": "04_QA_PROTOCOL/REPEATED_REVIEW_PROTOCOL.md",
+      "sha256": "d03835cd89d70c5305a7e48e6006769ba37fb4863f3b771bf776fcf9ae693123",
+      "size_bytes": 2247
+    },
+    {
+      "path": "README.md",
+      "sha256": "67816499b02f40fb3ab21de3a89aa31ce0b30df88df87567e8fd3497f30a33a1",
+      "size_bytes": 804
+    }
+  ]
+}

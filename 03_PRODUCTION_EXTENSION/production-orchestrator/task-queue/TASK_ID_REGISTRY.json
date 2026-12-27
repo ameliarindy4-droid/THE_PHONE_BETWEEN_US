@@ -1,0 +1,24 @@
+﻿{
+    "registry_name":  "THE PHONE BETWEEN US TASK ID REGISTRY",
+    "project_id":  "THE_PHONE_BETWEEN_US",
+    "schema_version":  "0.1.0",
+    "registry_status":  "ACTIVE",
+    "id_format":  "TPBU-[MODULE]-[SCENE]-[SEQUENCE]",
+    "module_codes":  {
+                         "ORC":  "production-orchestrator",
+                         "LAS":  "layer-animation-system",
+                         "AUD":  "audio-post-production",
+                         "REN":  "rendering-pipeline",
+                         "QC":  "production-quality-control"
+                     },
+    "sequence_policy":  {
+                            "format":  "THREE_DIGIT",
+                            "starting_number":  1,
+                            "reuse_policy":  "NEVER_REUSE",
+                            "uniqueness_scope":  "GLOBAL"
+                        },
+    "registered_tasks":  [
+
+                         ],
+    "last_updated":  null
+}

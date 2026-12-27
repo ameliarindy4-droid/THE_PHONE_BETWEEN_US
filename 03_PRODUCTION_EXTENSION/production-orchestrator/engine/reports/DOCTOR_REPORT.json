@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-12-26T05:12:40Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "directory:00_BACKLOG",
+      "passed": true
+    },
+    {
+      "name": "directory:01_READY",
+      "passed": true
+    },
+    {
+      "name": "directory:02_IN_PROGRESS",
+      "passed": true
+    },
+    {
+      "name": "directory:03_BLOCKED",
+      "passed": true
+    },
+    {
+      "name": "directory:04_REVIEW",
+      "passed": true
+    },
+    {
+      "name": "directory:05_REVISION",
+      "passed": true
+    },
+    {
+      "name": "directory:06_DONE",
+      "passed": true
+    },
+    {
+      "name": "directory:07_CANCELLED",
+      "passed": true
+    },
+    {
+      "name": "module-folder:ORC",
+      "passed": true
+    },
+    {
+      "name": "module-folder:LAS",
+      "passed": true
+    },
+    {
+      "name": "module-folder:AUD",
+      "passed": true
+    },
+    {
+      "name": "module-folder:REN",
+      "passed": true
+    },
+    {
+      "name": "module-folder:QC",
+      "passed": true
+    },
+    {
+      "name": "registry-json",
+      "passed": true
+    },
+    {
+      "name": "initial-queue-json",
+      "passed": true
+    },
+    {
+      "name": "python-3.10+",
+      "passed": true
+    }
+  ]
+}

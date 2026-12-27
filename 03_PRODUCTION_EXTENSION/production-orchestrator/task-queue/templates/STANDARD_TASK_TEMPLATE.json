@@ -1,0 +1,56 @@
+﻿{
+    "task_id":  "TPBU-[MODULE]-[SCENE]-[SEQUENCE]",
+    "project_id":  "THE_PHONE_BETWEEN_US",
+    "task_name":  "REPLACE_WITH_TASK_NAME",
+    "module":  null,
+    "scene_id":  null,
+    "version":  "0.1.0",
+    "objective":  null,
+    "description":  null,
+    "scope":  [
+
+              ],
+    "priority":  "MEDIUM",
+    "assigned_role":  null,
+    "responsible_module":  null,
+    "reviewer":  "Claude Web",
+    "input_references":  [
+
+                         ],
+    "source_specification":  null,
+    "required_assets":  [
+
+                        ],
+    "prerequisites":  [
+
+                      ],
+    "expected_outputs":  [
+
+                         ],
+    "output_location":  null,
+    "output_format":  [
+
+                      ],
+    "dependencies":  [
+
+                     ],
+    "dependent_tasks":  [
+
+                        ],
+    "dependency_status":  "PENDING",
+    "validation_criteria":  [
+
+                            ],
+    "validation_method":  null,
+    "validation_result":  "PENDING",
+    "reviewer_approval":  "PENDING",
+    "status":  "NOT_STARTED",
+    "created_at":  null,
+    "updated_at":  null,
+    "started_at":  null,
+    "completed_at":  null,
+    "error_code":  null,
+    "error_description":  null,
+    "error_impact":  null,
+    "recovery_action":  null
+}

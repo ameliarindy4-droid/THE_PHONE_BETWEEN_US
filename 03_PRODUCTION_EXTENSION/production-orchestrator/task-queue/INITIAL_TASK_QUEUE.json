@@ -1,0 +1,22 @@
+{
+  "project_id": "THE_PHONE_BETWEEN_US",
+  "queue_name": "INITIAL TASK QUEUE",
+  "schema_version": "0.1.0",
+  "queue_status": "INITIALIZED",
+  "source_registry": "TASK_ID_REGISTRY.json",
+  "source_template": "templates/STANDARD_TASK_TEMPLATE.json",
+  "registered_task_count": 0,
+  "tasks": [],
+  "status_directories": [
+    "00_BACKLOG",
+    "01_READY",
+    "02_IN_PROGRESS",
+    "03_BLOCKED",
+    "04_REVIEW",
+    "05_REVISION",
+    "06_DONE",
+    "07_CANCELLED"
+  ],
+  "created_at": "2026-12-25T21:47:33Z",
+  "updated_at": "2026-12-26T05:17:56Z"
+}

@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-26T05:17:56Z",
+  "project": "THE_PHONE_BETWEEN_US",
+  "task_counts": {
+    "00_BACKLOG": 0,
+    "01_READY": 0,
+    "02_IN_PROGRESS": 0,
+    "03_BLOCKED": 0,
+    "04_REVIEW": 0,
+    "05_REVISION": 0,
+    "06_DONE": 0,
+    "07_CANCELLED": 0
+  },
+  "module_adapters": {
+    "ORC": {
+      "name": "production-orchestrator",
+      "adapter_status": "INTERFACE_READY",
+      "external_execution": "NOT_AUTOMATED"
+    },
+    "LAS": {
+      "name": "layer-animation-system",
+      "adapter_status": "INTERFACE_READY",
+      "external_execution": "NOT_AUTOMATED"
+    },
+    "AUD": {
+      "name": "audio-post-production",
+      "adapter_status": "INTERFACE_READY",
+      "external_execution": "NOT_AUTOMATED"
+    },
+    "REN": {
+      "name": "rendering-pipeline",
+      "adapter_status": "INTERFACE_READY",
+      "external_execution": "NOT_AUTOMATED"
+    },
+    "QC": {
+      "name": "production-quality-control",
+      "adapter_status": "INTERFACE_READY",
+      "external_execution": "NOT_AUTOMATED"
+    }
+  },
+  "github": {
+    "available": true,
+    "branch": "main",
+    "remotes": "origin\thttps://github.com/ameliarindy4-droid/THE_PHONE_BETWEEN_US.git (fetch)\norigin\thttps://github.com/ameliarindy4-droid/THE_PHONE_BETWEEN_US.git (push)",
+    "working_tree": "M 01_PROJECT_BIBLE/ASSET_INVENTORY.md\n D \"01_PROJECT_BIBLE/THE PHONE BETWEEN US \\342\\200\\224 Naskah Voice-Over v0.1.docx\"\n?? 00_PROJECT_CONTROL/\n?? 02_CHARACTERS/CHAR-001_ARSEN_KHAYDEN/\n?? 02_CHARACTERS/CHAR-002_ELARA_VALENCIA/\n?? 03_PRODUCTION_EXTENSION/\n?? 09_SOUND_AND_VOICE/\n?? 10_DOCUMENTATION/\n?? 13_RESEARCH/\n?? 99_AUDIT_LOGS/",
+    "push_performed": false
+  }
+}
