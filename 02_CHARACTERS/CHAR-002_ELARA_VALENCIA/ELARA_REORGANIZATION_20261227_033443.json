@@ -1,0 +1,255 @@
+﻿{
+    "Character":  "CHAR-002 ELARA VALENCIA",
+    "Timestamp":  "2026-12-27T03:34:45",
+    "Operation":  "NON_DESTRUCTIVE_REORGANIZATION",
+    "FilesMoved":  35,
+    "Moves":  [
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_ELARA_EDGE_REFINEMENT_V4_CANDIDATE.png",
+                      "To":  "05_WORKING\\01_V4_EDGE_REFINEMENT\\CHAR-002_ELARA_EDGE_REFINEMENT_V4_CANDIDATE.png",
+                      "SHA256":  "B6A0E6BC28D3AB09FC15B8983342FDBDDA2A6821BDA3E86D90CC4519EEC1ACA1",
+                      "SizeBytes":  121834,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_V4_AUDIT_REPORT.json",
+                      "To":  "05_WORKING\\01_V4_EDGE_REFINEMENT\\CHAR-002_V4_AUDIT_REPORT.json",
+                      "SHA256":  "70A568AED0B4F5C884CBD5BF726879BD90F29E242D2FBE417C07A2694CB62D24",
+                      "SizeBytes":  1454,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_V4_EDGE_PREVIEW.png",
+                      "To":  "05_WORKING\\01_V4_EDGE_REFINEMENT\\CHAR-002_V4_EDGE_PREVIEW.png",
+                      "SHA256":  "572F813DF0DAE9B743D57C30DE0E31B81189B35C4BEEB0CFEE5E679B14A3A450",
+                      "SizeBytes":  95724,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_V4_QC_TRIPLE_BACKGROUND.jpg",
+                      "To":  "05_WORKING\\01_V4_EDGE_REFINEMENT\\CHAR-002_V4_QC_TRIPLE_BACKGROUND.jpg",
+                      "SHA256":  "77586BDEC2A525D296CB9F8DB071D27FB97CD6BCEE6379232610FCF91EDCE61E",
+                      "SizeBytes":  63132,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\run_char002_v4.py",
+                      "To":  "05_WORKING\\01_V4_EDGE_REFINEMENT\\run_char002_v4.py",
+                      "SHA256":  "77C968016E779AB7BA2566AE950C51E316530770BA45AFCE4AB54911ED071039",
+                      "SizeBytes":  5378,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\CHAR-002_ELARA_V7_FRONT_CANDIDATE.png",
+                      "To":  "06_ARCHIVE\\03_V7\\FRONT_AUTO\\CHAR-002_ELARA_V7_FRONT_CANDIDATE.png",
+                      "SHA256":  "2C78BAC126CFDC8439F56B4A1144D25C163398C5DFFFFA2A6E729FACB72E7003",
+                      "SizeBytes":  106423,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\CHAR-002_V7_FRONT_AUDIT.json",
+                      "To":  "06_ARCHIVE\\03_V7\\FRONT_AUTO\\CHAR-002_V7_FRONT_AUDIT.json",
+                      "SHA256":  "F50250471F899F05BC489BAC5A0345BFD3848A85727374F1AA62CB9ACB6E2DA9",
+                      "SizeBytes":  450,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\CHAR-002_V7_FRONT_QC.jpg",
+                      "To":  "06_ARCHIVE\\03_V7\\FRONT_AUTO\\CHAR-002_V7_FRONT_QC.jpg",
+                      "SHA256":  "761512A61C453613494DADDF8F14858F3FF96DBA160AFFBE153FABF8E2FEAA50",
+                      "SizeBytes":  77229,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\CHAR-002_V7_FRONT_SOURCE_CROP.png",
+                      "To":  "06_ARCHIVE\\03_V7\\FRONT_AUTO\\CHAR-002_V7_FRONT_SOURCE_CROP.png",
+                      "SHA256":  "86F731D519E562F4313D3DB22A693AA5963BEC3F46E586AB8CBAEB63725C340B",
+                      "SizeBytes":  100308,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\run_v7_front.py",
+                      "To":  "06_ARCHIVE\\03_V7\\FRONT_AUTO\\run_v7_front.py",
+                      "SHA256":  "0D7D4CF37EEDDB61C9AB43EF2A45C19156F4C2DEF96EF9109EEC57108656E6CE",
+                      "SizeBytes":  2963,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_COORDINATE_DIAGNOSTIC\\CHAR-002_SOURCE_COORDINATE_GRID.jpg",
+                      "To":  "06_ARCHIVE\\03_V7\\COORDINATE_DIAGNOSTIC\\CHAR-002_SOURCE_COORDINATE_GRID.jpg",
+                      "SHA256":  "A6DEF1FEE85F020376EDDC918A948941904FEE43067F39D43A1556D7357417C6",
+                      "SizeBytes":  1157857,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_COORDINATE_DIAGNOSTIC\\run_v7_diagnostic.py",
+                      "To":  "06_ARCHIVE\\03_V7\\COORDINATE_DIAGNOSTIC\\run_v7_diagnostic.py",
+                      "SHA256":  "DA53645E968B9897C210D98AE494A267A5F028BA7476C248F29264D4D9215870",
+                      "SizeBytes":  1587,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V7_COORDINATE_DIAGNOSTIC\\V7_COORDINATE_AUDIT.json",
+                      "To":  "06_ARCHIVE\\03_V7\\COORDINATE_DIAGNOSTIC\\V7_COORDINATE_AUDIT.json",
+                      "SHA256":  "475354FFC1FEE37B60F513DB5716BB385EF4D74CA07FC192187F59F767159071",
+                      "SizeBytes":  456,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_01_FRONT.png",
+                      "To":  "06_ARCHIVE\\05_V10_RAW_EXTRACTION\\CHAR-002_ELARA_01_FRONT.png",
+                      "SHA256":  "ABEC85AB88E20505ED6739F48463F1D7BC8E284FB1B9BA4C01BCCAF3728336C2",
+                      "SizeBytes":  85815,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_02_THREE_QUARTER_FRONT.png",
+                      "To":  "06_ARCHIVE\\05_V10_RAW_EXTRACTION\\CHAR-002_ELARA_02_THREE_QUARTER_FRONT.png",
+                      "SHA256":  "F05F9E1738186A70BD0136B02D5ED947105B74E6FBE968ABCDD418FF8C28BBE8",
+                      "SizeBytes":  72592,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_03_SIDE.png",
+                      "To":  "06_ARCHIVE\\05_V10_RAW_EXTRACTION\\CHAR-002_ELARA_03_SIDE.png",
+                      "SHA256":  "D22908BEDBB5A0F5AFC4E057FC68F70091DFA60AD8207FD08F22FC491EA29D6A",
+                      "SizeBytes":  64719,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_04_BACK.png",
+                      "To":  "06_ARCHIVE\\05_V10_RAW_EXTRACTION\\CHAR-002_ELARA_04_BACK.png",
+                      "SHA256":  "54732E706B147373B0C57EA4B037D298223DB3892E0CF1BDE003BC0A09C3F2DC",
+                      "SizeBytes":  79291,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\extract_views.py",
+                      "To":  "06_ARCHIVE\\05_V10_RAW_EXTRACTION\\extract_views.py",
+                      "SHA256":  "5B3DEF8E86D0A44136D596FCD2BAA65704215629AF3BE7856C4B6E30604D5E66",
+                      "SizeBytes":  1211,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\V10_EXTRACTION_MANIFEST.json",
+                      "To":  "06_ARCHIVE\\05_V10_RAW_EXTRACTION\\V10_EXTRACTION_MANIFEST.json",
+                      "SHA256":  "644895AF86512DA17D36B4B417B54FFE88BDFEC0F12AFCB06F80B716029611AA",
+                      "SizeBytes":  891,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_ELARA_V5_AUTO_CANDIDATE.png",
+                      "To":  "06_ARCHIVE\\01_V5\\CHAR-002_ELARA_V5_AUTO_CANDIDATE.png",
+                      "SHA256":  "56C1A3A7564B3CA109225C3FE85854ECDE337087B63EAF1B305C4E7C9E68F04B",
+                      "SizeBytes":  80811,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_V5_AUTO_AUDIT.json",
+                      "To":  "06_ARCHIVE\\01_V5\\CHAR-002_V5_AUTO_AUDIT.json",
+                      "SHA256":  "FDC9F1B522014B4BDA4E703F0DCB1265A81C738ADB9AE387C9FA8EA5F6555D0D",
+                      "SizeBytes":  826,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_V5_AUTO_EDGE.png",
+                      "To":  "06_ARCHIVE\\01_V5\\CHAR-002_V5_AUTO_EDGE.png",
+                      "SHA256":  "87BE201BF7BDB07F72B78FB84DD512601DA42BA18D9CA97F2A0CD8A742F72D3A",
+                      "SizeBytes":  3758,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_V5_AUTO_QC.jpg",
+                      "To":  "06_ARCHIVE\\01_V5\\CHAR-002_V5_AUTO_QC.jpg",
+                      "SHA256":  "FBB3B4CC20D071748D091783256EC5831D57BE0DB263D5B30D8D6233EBDDE234",
+                      "SizeBytes":  47979,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\run_char002_v5_auto.py",
+                      "To":  "06_ARCHIVE\\01_V5\\run_char002_v5_auto.py",
+                      "SHA256":  "89ADE277C0F88885E7DF320E515944A56386635731E4E0EF5813C12C373E70E1",
+                      "SizeBytes":  5316,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V6_TARGETED\\CHAR-002_ELARA_V6_TARGETED_CANDIDATE.png",
+                      "To":  "06_ARCHIVE\\02_V6\\CHAR-002_ELARA_V6_TARGETED_CANDIDATE.png",
+                      "SHA256":  "4550EF03D5347D01ECE9BEB9D7736DEA814A15A3073561730D811FD5BAD8EE42",
+                      "SizeBytes":  92754,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V6_TARGETED\\CHAR-002_V6_TARGETED_AUDIT.json",
+                      "To":  "06_ARCHIVE\\02_V6\\CHAR-002_V6_TARGETED_AUDIT.json",
+                      "SHA256":  "29D5848F74A46EFF934E88069D2978C2FE7F393815E8A8C2B79272D4D27291D8",
+                      "SizeBytes":  451,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V6_TARGETED\\CHAR-002_V6_TARGETED_QC.jpg",
+                      "To":  "06_ARCHIVE\\02_V6\\CHAR-002_V6_TARGETED_QC.jpg",
+                      "SHA256":  "3208E9592B86A647C1B791A3901AE1EEA3D7C4CEAFCB540470C661FE487335D4",
+                      "SizeBytes":  53062,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V6_TARGETED\\run_char002_v6.py",
+                      "To":  "06_ARCHIVE\\02_V6\\run_char002_v6.py",
+                      "SHA256":  "C44DB7D36F906DE1C568C523B5A9A53C79EA2184EA2B14B75B055CA7FC5BBAD1",
+                      "SizeBytes":  3239,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V8_SUPERRES_ASSET\\CHAR-002_ELARA_V8_2048PX.png",
+                      "To":  "06_ARCHIVE\\04_V8\\CHAR-002_ELARA_V8_2048PX.png",
+                      "SHA256":  "D8988876F8A84754104DC9CD9C676B7D2664308DB8C466BCC9F86463887A1FCA",
+                      "SizeBytes":  2105829,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V8_SUPERRES_ASSET\\CHAR-002_ELARA_V8_AUDIT.json",
+                      "To":  "06_ARCHIVE\\04_V8\\CHAR-002_ELARA_V8_AUDIT.json",
+                      "SHA256":  "93CEDBBF1324DAB5EAB7F990594369F41DA00B7BBB525423ACC5212C8B55DDB6",
+                      "SizeBytes":  444,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V8_SUPERRES_ASSET\\CHAR-002_ELARA_V8_QC.jpg",
+                      "To":  "06_ARCHIVE\\04_V8\\CHAR-002_ELARA_V8_QC.jpg",
+                      "SHA256":  "DF1AB81702955EEB59C9B2D02E2BF40C17D422579C9495D8C1FCA9DC3A665BB7",
+                      "SizeBytes":  706456,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V8_SUPERRES_ASSET\\run_v8.py",
+                      "To":  "06_ARCHIVE\\04_V8\\run_v8.py",
+                      "SHA256":  "976F693035FA55699FB1EB17CF1E6A0E7DE6809CBDE0C733A59D282D83B0C009",
+                      "SizeBytes":  2233,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "ELARA_IMAGE_DIMENSION_AUDIT.json",
+                      "To":  "08_AUDIT_REPORTS\\ELARA_IMAGE_DIMENSION_AUDIT.json",
+                      "SHA256":  "B843132773E0F8F9BFB55EB5BB4870757F5F8915D70BCA5F6CC14AD77EC5919E",
+                      "SizeBytes":  3279,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "04_PRODUCTION_ASSETS\\WORKING\\V9_MASTER_SOURCE\\V9_MASTER_SOURCE_AUDIT.json",
+                      "To":  "08_AUDIT_REPORTS\\V9_MASTER_SOURCE_AUDIT.json",
+                      "SHA256":  "CE34D1D3225F4DF80386162B71C46C643020E80A9EE563641AEEB54297969CD4",
+                      "SizeBytes":  453,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  },
+                  {
+                      "From":  "05_WORKING\\01_V4_EDGE_REFINEMENT\\CHAR-002_V4_AUDIT_REPORT.json",
+                      "To":  "08_AUDIT_REPORTS\\CHAR-002_V4_AUDIT_REPORT.json",
+                      "SHA256":  "70A568AED0B4F5C884CBD5BF726879BD90F29E242D2FBE417C07A2694CB62D24",
+                      "SizeBytes":  1454,
+                      "Status":  "MOVED_AND_VERIFIED"
+                  }
+              ],
+    "DeletedFiles":  0,
+    "MasterSourceDeletion":  false
+}

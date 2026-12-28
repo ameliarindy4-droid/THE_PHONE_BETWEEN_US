@@ -1,0 +1,149 @@
+{
+  "character_id": "CHAR-002",
+  "character_name": "Elara Valencia",
+  "source_crop": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_character_crop.png",
+  "crop_size": [
+    1254,
+    1254
+  ],
+  "opaque_pixels": 1487676,
+  "transparent_pixels": 84840,
+  "opaque_percentage": 94.6,
+  "segmentation_method": "background_alpha_only",
+  "tool": "Pillow",
+  "status": "INCOMPLETE",
+  "layers": [
+    {
+      "layer_id": "background",
+      "layer_name": "Background",
+      "z_order": 0,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Background.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "body",
+      "layer_name": "Body",
+      "z_order": 5,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Body.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "head",
+      "layer_name": "Head",
+      "z_order": 10,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Head.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "hair",
+      "layer_name": "Hair",
+      "z_order": 15,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Hair.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "face_base",
+      "layer_name": "Face Base",
+      "z_order": 20,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Face_Base.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "eyes",
+      "layer_name": "Eyes",
+      "z_order": 25,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Eyes.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "eyebrows",
+      "layer_name": "Eyebrows",
+      "z_order": 30,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Eyebrows.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "mouth",
+      "layer_name": "Mouth",
+      "z_order": 35,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Mouth.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "hands",
+      "layer_name": "Hands",
+      "z_order": 40,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Hands.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "clothing_details",
+      "layer_name": "Clothing Details",
+      "z_order": 45,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Clothing_Details.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    },
+    {
+      "layer_id": "accessories",
+      "layer_name": "Accessories",
+      "z_order": 50,
+      "file": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_Accessories.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "status": "PLACEHOLDER",
+      "note": "Manual mask required — Pillow cannot perform semantic segmentation. Layer is transparent placeholder."
+    }
+  ]
+}

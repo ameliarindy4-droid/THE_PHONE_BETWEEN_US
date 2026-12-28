@@ -1,0 +1,29 @@
+{
+  "source": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\02_CHARACTERS\\CHAR-001_ARSEN_KHAYDEN\\04_PRODUCTION_ASSETS\\CHAR-001_ARSEN_FULLBODY_BASE.png",
+  "output": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\02_CHARACTERS\\CHAR-001_ARSEN_KHAYDEN\\04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-001_EDGE_REFINEMENT_V4_CANDIDATE.png",
+  "resolution": [
+    1024,
+    1536
+  ],
+  "source_alpha_extrema": [
+    0,
+    254
+  ],
+  "output_alpha_extrema": [
+    0,
+    254
+  ],
+  "source_nonzero_alpha": 394295,
+  "output_nonzero_alpha": 363750,
+  "removed_pixels": 30545,
+  "components_detected": 1,
+  "minimum_component_area": 36,
+  "output_bbox": [
+    296,
+    12,
+    746,
+    1528
+  ],
+  "visual_qc_required": true,
+  "rigging_approved": false
+}

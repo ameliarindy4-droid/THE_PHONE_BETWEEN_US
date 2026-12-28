@@ -1,0 +1,86 @@
+﻿[
+    {
+        "File":  "01_MASTER_REFERENCE\\CHAR-002_SOURCE_REFERENCE.png",
+        "ImageInfo":  "1254 x 1254 | RGBA"
+    },
+    {
+        "File":  "02_CHARACTER_SHEETS\\Elegant Aristocratic Lady Character Sheet.png",
+        "ImageInfo":  "1254 x 1254 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_ELARA_EDGE_REFINEMENT_V4_CANDIDATE.png",
+        "ImageInfo":  "141 x 352 | RGBA"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_V4_EDGE_PREVIEW.png",
+        "ImageInfo":  "141 x 352 | RGBA"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_V4_QC_TRIPLE_BACKGROUND.jpg",
+        "ImageInfo":  "423 x 402 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_01_FRONT.png",
+        "ImageInfo":  "130 x 380 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_02_THREE_QUARTER_FRONT.png",
+        "ImageInfo":  "110 x 380 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_03_SIDE.png",
+        "ImageInfo":  "105 x 380 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V10_VIEW_EXTRACTION\\CHAR-002_ELARA_04_BACK.png",
+        "ImageInfo":  "120 x 380 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_ELARA_V5_AUTO_CANDIDATE.png",
+        "ImageInfo":  "84 x 358 | RGBA"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_V5_AUTO_EDGE.png",
+        "ImageInfo":  "84 x 358 | L"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_V5_AUTO_QC.jpg",
+        "ImageInfo":  "252 x 358 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V6_TARGETED\\CHAR-002_ELARA_V6_TARGETED_CANDIDATE.png",
+        "ImageInfo":  "105 x 331 | RGBA"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V6_TARGETED\\CHAR-002_V6_TARGETED_QC.jpg",
+        "ImageInfo":  "315 x 331 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V7_COORDINATE_DIAGNOSTIC\\CHAR-002_SOURCE_COORDINATE_GRID.jpg",
+        "ImageInfo":  "1254 x 1254 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\CHAR-002_ELARA_V7_FRONT_CANDIDATE.png",
+        "ImageInfo":  "109 x 368 | RGBA"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\CHAR-002_V7_FRONT_QC.jpg",
+        "ImageInfo":  "327 x 368 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V7_FRONT_AUTO\\CHAR-002_V7_FRONT_SOURCE_CROP.png",
+        "ImageInfo":  "120 x 380 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V8_SUPERRES_ASSET\\CHAR-002_ELARA_V8_2048PX.png",
+        "ImageInfo":  "607 x 2048 | RGBA"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V8_SUPERRES_ASSET\\CHAR-002_ELARA_V8_QC.jpg",
+        "ImageInfo":  "1821 x 2048 | RGB"
+    },
+    {
+        "File":  "04_PRODUCTION_ASSETS\\WORKING\\V9_MASTER_SOURCE\\CHAR-002_MASTER_SOURCE.png",
+        "ImageInfo":  "1254 x 1254 | RGBA"
+    }
+]

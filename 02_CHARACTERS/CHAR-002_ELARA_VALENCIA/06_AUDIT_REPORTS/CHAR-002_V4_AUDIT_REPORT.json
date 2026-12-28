@@ -1,0 +1,39 @@
+{
+  "character": "CHAR-002 ELARA VALENCIA",
+  "pipeline": "ONE_RUN_V4",
+  "source": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_character_crop.png",
+  "source_sha256": "c35a5e50d47d46eb1d783d0b2400a6c3682b0c9b110d84512edaffc0c135f7eb",
+  "candidate": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\02_CHARACTERS\\CHAR-002_ELARA_VALENCIA\\04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_ELARA_EDGE_REFINEMENT_V4_CANDIDATE.png",
+  "candidate_sha256": "b6a0e6bc28d3ab09fc15b8983342fdbdda2a6821bda3e86d90cc4519eec1aca1",
+  "resolution": [
+    141,
+    352
+  ],
+  "selected_roi": [
+    329,
+    48,
+    134,
+    370
+  ],
+  "source_resolution": [
+    1254,
+    1254
+  ],
+  "alpha_min": 0,
+  "alpha_max": 255,
+  "transparent_pixels": 22412,
+  "partial_alpha_pixels": 2337,
+  "opaque_pixels": 24883,
+  "nontransparent_pixels": 27220,
+  "bbox_source": [
+    327,
+    77,
+    468,
+    429
+  ],
+  "qc_preview": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\02_CHARACTERS\\CHAR-002_ELARA_VALENCIA\\04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_V4_QC_TRIPLE_BACKGROUND.jpg",
+  "edge_preview": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\02_CHARACTERS\\CHAR-002_ELARA_VALENCIA\\04_PRODUCTION_ASSETS\\WORKING\\EDGE_REFINEMENT_V4\\CHAR-002_V4_EDGE_PREVIEW.png",
+  "components_detected": 1,
+  "status": "CANDIDATE_REQUIRES_VISUAL_QC",
+  "rigging_approved": false
+}

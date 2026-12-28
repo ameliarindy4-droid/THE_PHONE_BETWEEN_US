@@ -1,0 +1,22 @@
+{
+  "character": "CHAR-002 ELARA VALENCIA",
+  "pipeline": "V7_FRONT_AUTO",
+  "source_resolution": [
+    1254,
+    1254
+  ],
+  "selected_roi": [
+    330,
+    40,
+    450,
+    420
+  ],
+  "candidate_resolution": [
+    109,
+    368
+  ],
+  "alpha_nontransparent": 29107,
+  "candidate_sha256": "2c78bac126cfdc8439f56b4a1144d25c163398c5dffffa2a6e729facb72e7003",
+  "status": "CANDIDATE_REQUIRES_VISUAL_QC",
+  "rigging_approved": false
+}

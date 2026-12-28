@@ -1,0 +1,58 @@
+[
+  {
+    "asset": "CHAR-002_ELARA_01_FRONT.png",
+    "crop": [
+      330,
+      35,
+      460,
+      415
+    ],
+    "size": [
+      130,
+      380
+    ],
+    "status": "REFERENCE_CROP_REVIEW_REQUIRED"
+  },
+  {
+    "asset": "CHAR-002_ELARA_02_THREE_QUARTER_FRONT.png",
+    "crop": [
+      455,
+      35,
+      565,
+      415
+    ],
+    "size": [
+      110,
+      380
+    ],
+    "status": "REFERENCE_CROP_REVIEW_REQUIRED"
+  },
+  {
+    "asset": "CHAR-002_ELARA_03_SIDE.png",
+    "crop": [
+      560,
+      35,
+      665,
+      415
+    ],
+    "size": [
+      105,
+      380
+    ],
+    "status": "REFERENCE_CROP_REVIEW_REQUIRED"
+  },
+  {
+    "asset": "CHAR-002_ELARA_04_BACK.png",
+    "crop": [
+      660,
+      35,
+      780,
+      415
+    ],
+    "size": [
+      120,
+      380
+    ],
+    "status": "REFERENCE_CROP_REVIEW_REQUIRED"
+  }
+]

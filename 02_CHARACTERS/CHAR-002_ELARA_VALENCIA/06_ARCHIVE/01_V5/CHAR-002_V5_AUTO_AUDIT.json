@@ -1,0 +1,27 @@
+{
+  "character": "CHAR-002 ELARA VALENCIA",
+  "pipeline": "V5_AUTO",
+  "source": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\03_PRODUCTION_EXTENSION\\character-assets\\layers\\CHAR-002_character_crop.png",
+  "candidate": "C:\\Users\\lenip\\THE_PHONE_BETWEEN_US\\02_CHARACTERS\\CHAR-002_ELARA_VALENCIA\\04_PRODUCTION_ASSETS\\WORKING\\V5_AUTO\\CHAR-002_ELARA_V5_AUTO_CANDIDATE.png",
+  "candidate_sha256": "56c1a3a7564b3ca109225c3fe85854ecde337087b63eaf1b305c4e7c9e68f04b",
+  "source_resolution": [
+    1254,
+    1254
+  ],
+  "candidate_resolution": [
+    84,
+    358
+  ],
+  "detected_candidates": 1,
+  "detected_bounds": [
+    569,
+    50,
+    85,
+    358
+  ],
+  "alpha_min": 0,
+  "alpha_max": 255,
+  "nontransparent_pixels": 21018,
+  "status": "CANDIDATE_REQUIRES_VISUAL_QC",
+  "rigging_approved": false
+}

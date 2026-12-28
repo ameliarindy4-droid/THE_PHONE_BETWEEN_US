@@ -1,0 +1,18 @@
+{
+  "character": "CHAR-002 ELARA VALENCIA",
+  "pipeline": "V8_LANCZOS_UPSCALE",
+  "input_resolution": [
+    109,
+    368
+  ],
+  "output_resolution": [
+    607,
+    2048
+  ],
+  "method": "OpenCV INTER_LANCZOS4",
+  "alpha_preserved": true,
+  "sha256": "d8988876f8a84754104dc9cd9c676b7d2664308db8c466bcc9f86463887a1fca",
+  "status": "UPSCALED_CANDIDATE_REQUIRES_QC",
+  "rigging_approved": false,
+  "detail_reconstruction": false
+}
